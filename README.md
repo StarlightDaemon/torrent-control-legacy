@@ -1,8 +1,14 @@
-# Deprecated — development ended
+# Torrent Control — Legacy Archive
 
-CTRL is no longer maintained or developed. This repository is retained as a
-read-only archive for reference. No new features, bug fixes, security updates,
-or releases are planned. The documentation below describes the historical project.
+> **Discontinued.** This repository preserves the original CTRL torrent-management browser extension for historical reference.
+
+Development ended in October 2026. No new features, bug fixes, security updates,
+or releases are planned. The historical source and Git history are retained.
+
+This project is separate from **CTRL — HomeLab Toolkit** (Client-side Toolkit and Refinement Layer).
+The new project is an independent product, not an update, fork, continuation, or upgrade of this extension.
+
+The documentation below describes the historical torrent-management project.
 
 See the [closure report](docs/closure/2026-10-16-final-security.md) for the final security review
 and outstanding findings.
@@ -15,7 +21,7 @@ CTRL is a browser extension for Chrome and Firefox. It talks directly to a
 torrent client you already run — on your machine, your NAS or a server you
 control — and shows and controls that client's queue from the toolbar.
 
-[![CI](https://github.com/StarlightDaemon/CTRL/actions/workflows/ci.yml/badge.svg)](https://github.com/StarlightDaemon/CTRL/actions/workflows/ci.yml)
+[![CI](https://github.com/StarlightDaemon/torrent-control-legacy/actions/workflows/ci.yml/badge.svg)](https://github.com/StarlightDaemon/torrent-control-legacy/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 ---
@@ -51,7 +57,7 @@ The extension is English-only in this release.
 
 ## Installation
 
-Store listings are being prepared. Until then, install a release package from [GitHub Releases](https://github.com/StarlightDaemon/CTRL/releases):
+No public release or browser-store package was published according to the historical project records. The instructions below describe the former internal test installation process; they are retained for reference only.
 
 - **Chrome**: unzip, open `chrome://extensions`, enable *Developer mode*, *Load unpacked*, select the unzipped folder.
 - **Firefox**: open `about:debugging#/runtime/this-firefox`, *Load Temporary Add-on*, select the `.zip`. Temporary add-ons are removed when Firefox restarts.
