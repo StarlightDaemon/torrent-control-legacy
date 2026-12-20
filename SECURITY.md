@@ -1,6 +1,6 @@
 # Security Policy
 
-CTRL is deprecated and no longer maintained. No version receives security
+Torrent Control Legacy is deprecated and no longer maintained. No version receives security
 updates, and there is no guaranteed response or remediation timeline.
 
 The [closure report](docs/closure/2026-10-15.md) records the final security review

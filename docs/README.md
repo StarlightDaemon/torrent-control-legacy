@@ -1,4 +1,6 @@
-# CTRL Documentation
+# Torrent Control Legacy — Historical Documentation
+
+> Discontinued project. All linked engineering records are historical; no active development or support is provided.
 
 ## Quick Links
 

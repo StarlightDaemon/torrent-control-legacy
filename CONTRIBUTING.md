@@ -1,14 +1,14 @@
-# Contributing to CTRL
+# Torrent Control Legacy — Historical Contribution Guidelines
 
 > **Deprecated:** development has ended and contributions are no longer accepted.
 > The guidelines below are historical. See the [closure report](docs/closure/2026-10-15.md).
 
-Thank you for your interest in contributing to CTRL! This document provides guidelines for contributing.
+These former contribution instructions are retained only for reference.
 
 ## Getting Started
 
 1. Fork the repository
-2. Clone your fork: `git clone https://github.com/YOUR_USERNAME/CTRL.git`
+2. Clone your fork: `git clone https://github.com/YOUR_USERNAME/torrent-control-legacy.git`
 3. Install dependencies: `cd extension && npm install`
 4. Create a branch: `git checkout -b feature/your-feature-name`
 
@@ -102,5 +102,5 @@ chore: update dependencies
 
 ## Questions?
 
-Open a [Discussion](https://github.com/StarlightDaemon/CTRL/discussions) or [Issue](https://github.com/StarlightDaemon/CTRL/issues).
+This archive does not accept contributions, bug reports or support requests.
 

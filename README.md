@@ -1,27 +1,26 @@
 # Torrent Control — Legacy Archive
 
-> **Discontinued.** This repository preserves the original CTRL torrent-management browser extension for historical reference.
+> **Discontinued.** This repository preserves the retired torrent-management browser extension for historical reference.
 
 Development ended in October 2026. No new features, bug fixes, security updates,
 or releases are planned. The historical source and Git history are retained.
 
 This project is separate from **CTRL — HomeLab Toolkit** (Client-side Toolkit and Refinement Layer).
-The new project is an independent product, not an update, fork, continuation, or upgrade of this extension.
+The new project is an independent product, not a successor, fork, continuation, or upgrade of this extension. Torrent Control Legacy is not a predecessor of the new HomeLab Toolkit.
 
 The documentation below describes the historical torrent-management project.
 
 See the [closure report](docs/closure/2026-10-16-final-security.md) for the final security review
 and outstanding findings.
 
-# CTRL
+## Historical product overview
 
 > **Send magnet links to your own BitTorrent client and control its queue from the browser.**
 
-CTRL is a browser extension for Chrome and Firefox. It talks directly to a
+Torrent Control Legacy is a browser extension for Chrome and Firefox. It talks directly to a
 torrent client you already run — on your machine, your NAS or a server you
 control — and shows and controls that client's queue from the toolbar.
 
-[![CI](https://github.com/StarlightDaemon/torrent-control-legacy/actions/workflows/ci.yml/badge.svg)](https://github.com/StarlightDaemon/torrent-control-legacy/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 ---
@@ -31,7 +30,7 @@ control — and shows and controls that client's queue from the toolbar.
 - **Add** magnet links and torrent URLs from the toolbar popup or the right-click menu, optionally paused, with a label and a download folder.
 - **See and control** the client's queue: pause, resume, remove (files are kept), live transfer speeds, a toolbar badge with the active count or download speed.
 - **Several servers**: configure more than one client and switch between them.
-- **Encrypted vault**: server addresses and logins are encrypted on your device with a master password (PBKDF2 + AES-GCM) and sent only to the client you configured. Nothing is sent to the CTRL developer; there is no telemetry.
+- **Encrypted vault**: server addresses and logins are encrypted on your device with a master password (PBKDF2 + AES-GCM) and sent only to the client you configured. Nothing is sent to the Torrent Control Legacy developer; there is no telemetry.
 - **Backup**: export your server list with or without passwords (clearly labelled) and import it elsewhere.
 
 ## Supported clients
@@ -65,20 +64,20 @@ No public release or browser-store package was published according to the histor
 ## First use
 
 1. Choose a master password. It encrypts your server logins on this device and cannot be recovered; forgetting it means resetting the vault (Settings → System).
-2. Add your client: name, client type, the full address of its web interface (for example `http://192.168.1.10:9091/` or `https://nas.example/qbt/`), username and password. CTRL asks the browser for permission to contact that address.
+2. Add your client: name, client type, the full address of its web interface (for example `http://192.168.1.10:9091/` or `https://nas.example/qbt/`), username and password. Torrent Control Legacy asks the browser for permission to contact that address.
 3. *Test connection*, then *Save*. The toolbar popup now shows the queue; right-click a magnet link to add it.
 
-Plain `http://` to a server outside your local network is allowed but CTRL warns you: anyone on the path can read or alter the login and the commands. Prefer `https://` where the client or a reverse proxy offers it.
+Plain `http://` to a server outside your local network is allowed but Torrent Control Legacy warns you: anyone on the path can read or alter the login and the commands. Prefer `https://` where the client or a reverse proxy offers it.
 
 ## Permissions
 
 | Permission | Why |
 |---|---|
 | `storage` | your settings and the encrypted vault (local); the session key and queue snapshot (session storage) |
-| `contextMenus` | the right-click "Add to CTRL" entries |
+| `contextMenus` | the historical right-click add-to-client entries |
 | `notifications` | optional "torrent added / failed" notifications (can be switched off) |
-| `alarms` | a one-minute badge refresh while no CTRL window is open (only when the badge is enabled) |
-| `declarativeNetRequestWithHostAccess` | a rule, limited to the qBittorrent server you configured, that sets the `Origin`/`Referer` headers of CTRL's own requests to that server so qBittorrent's default cross-site protection accepts them — without asking you to weaken your server. It affects no other site |
+| `alarms` | a one-minute badge refresh while no Torrent Control Legacy window is open (only when the badge is enabled) |
+| `declarativeNetRequestWithHostAccess` | a rule, limited to the qBittorrent server you configured, that sets the `Origin`/`Referer` headers of Torrent Control Legacy's own requests to that server so qBittorrent's default cross-site protection accepts them — without asking you to weaken your server. It affects no other site |
 | host access (`http://*/*`, `https://*/*`, **optional**) | requested per server address, only when you add a server |
 
 The full data-handling description is in the [privacy policy](docs/PRIVACY_POLICY.md).
@@ -110,8 +109,8 @@ See [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md), including how to run the live ve
 
 ## License
 
-MIT © CTRL Contributors
+MIT — see [LICENSE](LICENSE) for historical copyright notices.
 
 ## Acknowledgments
 
-Inspired by [Torrent Control](https://github.com/AthanasiusBrainworx/torrent-control). CTRL is a complete rewrite.
+Inspired by [Torrent Control](https://github.com/AthanasiusBrainworx/torrent-control). Torrent Control Legacy is a complete rewrite.

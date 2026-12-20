@@ -1,17 +1,17 @@
-# CTRL Roadmap
+# Torrent Control Legacy — Historical Roadmap
 
 > **Deprecated:** this roadmap is historical. Development and release plans have
 > ended; its unfinished items are not commitments. See the [closure report](docs/closure/2026-10-15.md).
 
-> **Strategic direction for the CTRL browser extension**
+> **Strategic direction for the Torrent Control Legacy browser extension**
 
-Status note: This roadmap is strategic direction, not the public live-status page. Use [docs/BETA_TESTING.md](docs/BETA_TESTING.md) for the current beta-status and tester-facing state.
+Status note: All roadmap dates and status labels below are historical, not current release or distribution evidence. The v1 program ended without a public release. See [the archived testing guide](docs/BETA_TESTING.md).
 
 ---
 
 ## Vision
 
-Transform CTRL from a working port into a **Best-in-Class** torrent management solution with:
+Transform Torrent Control Legacy from a working port into a **Best-in-Class** torrent management solution with:
 - 🚀 Performance for 10k+ torrents
 - 🌍 Full internationalization
 - 🔒 Enterprise-grade security
@@ -100,7 +100,7 @@ Transform CTRL from a working port into a **Best-in-Class** torrent management s
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for how to get involved.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for historical contribution procedures. Contributions are no longer accepted.
 
 ---
 
